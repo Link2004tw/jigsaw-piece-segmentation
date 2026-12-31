@@ -1,0 +1,11 @@
+# dataset (not redistributed) and generated outputs
+data/
+piece_*.png
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# notebooks
+.ipynb_checkpoints/

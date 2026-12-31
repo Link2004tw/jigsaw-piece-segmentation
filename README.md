@@ -1,5 +1,7 @@
 # jigsaw-piece-segmentation
 
+**Live interactive demo:** [link2004tw.github.io/projects/jigsaw-piece-segmentation/](https://link2004tw.github.io/projects/jigsaw-piece-segmentation/) — a JS re-implementation of the pipeline: Canny → candidate grid → density test → piece crops.
+
 Classical computer vision — no machine learning — for segmenting scattered
 jigsaw pieces from an image: detect the puzzle's grid size, size the pieces
 from the frequency spectrum, validate candidate grid lines by edge density,
